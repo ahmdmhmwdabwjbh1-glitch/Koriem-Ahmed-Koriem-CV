@@ -1,0 +1,424 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+}
+
+.master {
+    width: 20%;
+    height: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a1,
+.a2,
+.a3,
+.a4 {
+    width: 10%;
+    height: 52%;
+    background-color: white;
+    border: solid white 1px;
+    border-radius: 50%;
+    margin: 1%;
+}
+
+.a1 {
+    animation-name: aa1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+}
+
+@keyframes aa1 {
+
+    0% {
+        background-color: white;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    100% {
+        background-color: white;
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    0% {
+        background-color: white;
+    }
+}
+
+.a2 {
+    animation-name: aa2;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-delay: 6s;
+    animation-direction: reverse;
+}
+
+@keyframes aa2 {
+
+    0% {
+        background-color: white;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    100% {
+        background-color: white;
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    0% {
+        background-color: white;
+    }
+}
+
+.a3 {
+    animation-name: aa3;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-delay: 9s;
+    animation-direction: reverse;
+}
+
+@keyframes aa3 {
+
+    0% {
+        background-color: white;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    100% {
+        background-color: white;
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    0% {
+        background-color: white;
+    }
+}
+
+.a4 {
+    animation-name: aa4;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-delay: 12s;
+    animation-direction: reverse;
+}
+
+@keyframes aa4 {
+    0% {
+        background-color: white;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    100% {
+        background-color: white;
+    }
+
+    97% {
+        background-color: rgba(0, 0, 6, 6.400);
+    }
+
+    87% {
+        background-color: rgba(0, 0, 0, 0.300);
+    }
+
+    75% {
+        background-color: rgba(0, 0, 0, 0.200);
+    }
+
+    65% {
+        background-color: rgba(0, 0, 0, 0.100);
+    }
+
+    55% {
+        background-color: rgba(0, 0, 0, 0.50);
+    }
+
+    45% {
+        background-color: rgba(0, 0, 0, 0.1);
+    }
+
+    35% {
+        background-color: rgba(0, 0, 0, 0.01);
+    }
+
+    25% {
+        background-color: gray;
+    }
+
+    15% {
+        background-color: #eee;
+    }
+
+    0% {
+        background-color: white;
+    }
+}
+
+h1 {
+    width: 105%;
+    padding-left: 2%;
+    background-color: beige;
+    margin-bottom: 5%;
+}
+
+span {
+    color: #0066ff;
+}

@@ -1,0 +1,246 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+header {
+    width: 100%;
+    height: 100%;
+    margin-bottom: 6%;
+}
+
+nav {
+    position: fixed;
+    z-index: 1;
+    background: #0082e6;
+    height: 80px;
+    width: 100%;
+}
+
+label.logo {
+    color: white;
+    font-size: 35px;
+    line-height: 80px;
+    padding: 0 100px;
+    font-weight: bold;
+}
+
+nav ul {
+    float: right;
+    margin-right: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+
+nav ul li a {
+    color: white;
+    font-size: 17px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+.a:hover {
+    background-color: #4ab0ff;
+    transition: .9s;
+}
+
+.checkbtn {
+    font-size: 30px;
+    color: white;
+    float: right;
+    line-height: 80px;
+    margin-right: 40px;
+    cursor: pointer;
+    display: none;
+}
+
+#check {
+    display: none;
+}
+
+.title {
+    font-size: 30px;
+    background-image: url(img/pexels-olia-danilevich-5088180.jpg);
+    background-size: cover;
+    filter: blur(0.5px);
+    width: 100%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+    color: #30a5ff;
+}
+
+.title span {
+    display: block;
+}
+
+/*  */
+.a1 {
+    margin-top: -3%;
+    width: 100%;
+    height: 70vh;
+    font-size: 30px;
+    display: flex;
+    color: rgb(98, 98, 98);
+}
+
+.a1 div img {
+    width: 100%;
+    text-align: left;
+}
+
+.a2 {
+    width: 100%;
+    height: 65vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #eee;
+    color: rgb(98, 98, 98);
+}
+
+.a2 p {
+    padding-top: 6%;
+    padding-left: 4%;
+    font-size: 30px;
+}
+
+.a4 {
+    background-color: red;
+    border: solid red 1px;
+    border-radius: 5%;
+    width: 9.5%;
+    color: white;
+    margin-left: 6%;
+    margin-top: 10%;
+    padding: 3px 2px;
+    font-size: 20px;
+}
+
+.a4:hover {
+    width: 12%;
+    text-align: center;
+    transition: 1010ms;
+    padding: 3px 5px;
+}
+
+.a3 {
+    width: 100%;
+    height: 89vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #eee;
+    color: rgb(98, 98, 98);
+    padding-top: 3%;
+    padding-left: 2%;
+}
+
+
+
+.a3 p {
+    font-size: 20px;
+}
+
+.a5 {
+    background-color: #9900e6c8;
+    color: white;
+    padding: 1px 71px;
+}
+
+.a5:hover {
+    padding: 1px 68px;
+    transition: 900ms;
+}
+
+#a1 {
+    animation-name: color;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+}
+
+@keyframes color {
+    0% {
+        background-color: #9900e6c8;
+    }
+
+    25% {
+        background-color: #e600de;
+    }
+
+    50% {
+        background-color: #e6009d;
+    }
+
+    75% {
+        background-color: #e60049c8;
+    }
+
+    100% {
+        background-color: #e6003d;
+    }
+
+}
+
+footer {
+    width: 100%;
+    height: 48vh;
+    background-color: #141414dc;
+    color: #888888;
+}
+
+.a7 {
+    padding-top: 5%;
+    padding-left: 3%;
+    font-size: 22px;
+    height: 50%;
+}
+
+.a8 {
+    display: flex;
+    flex-direction: column;
+    height: 50%;
+    width: 25%;
+    margin-left: 3%;
+    justify-content: center;
+    align-items: center;
+}
+
+.a8 input {
+    border: none;
+    margin-top: 3%;
+}
+
+.cont {
+    padding-top: 1%;
+    padding-right: 0;
+    padding-bottom: 26%;
+    padding-left: 1%;
+}
+
+.cont2 {
+    padding-top: 1%;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 1%;
+}
+
+.a9 {
+    width: 100%;
+    background-color: #141214;
+}
